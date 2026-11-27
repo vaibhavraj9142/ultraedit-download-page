@@ -1,4 +1,4 @@
-# UltraEdit Download Page Replica
+# UltraEdit Download Page
 
 Static responsive web page ready for GitHub Pages deployment.
 
